@@ -5,14 +5,15 @@ categories:
 tags:
   - movies
 params:
-  entries: 4
+  entries: 5
 ---
 
 I don't watch movies very often so this probably won't have much :(
 
 | Movie                     | Score | Date  |
 |---------------------------|-------|-------|
-| [Backrooms](https://www.imdb.com/title/tt26657236/) | 🌕🌕🌕🌗🌑 | 09/06 |
+| [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616) | 🌕🌕🌕🌑🌑 | 09/06 |
+| [Backrooms](https://www.imdb.com/title/tt26657236/) | 🌕🌕🌕🌕🌑 | 09/06 |
 | [The Super Mario Galaxy Movie](https://www.imdb.com/title/tt28650488) | 🌕🌕🌕🌑🌑 | 13/04 |
-| [The Passion of the Christ](https://www.imdb.com/title/tt0335345/) | 🌕🌕🌕🌕🌑 | 04/03 |
+| [The Passion of the Christ](https://www.imdb.com/title/tt0335345/) | 🌕🌕🌕🌗🌑 | 04/03 |
 | [Annihilation](https://www.imdb.com/title/tt2798920/)              | 🌕🌕🌕🌑🌑 | 29/01 |
