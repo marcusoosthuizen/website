@@ -12,7 +12,7 @@ I don't watch movies very often so this probably won't have much :(
 
 | Movie                     | Score | Date  |
 |---------------------------|-------|-------|
-| [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616) | 🌕🌕🌕🌑🌑 | 09/06 |
+| [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616) | 🌕🌕🌕🌑🌑 | 02/07 |
 | [Backrooms](https://www.imdb.com/title/tt26657236/) | 🌕🌕🌕🌕🌑 | 09/06 |
 | [The Super Mario Galaxy Movie](https://www.imdb.com/title/tt28650488) | 🌕🌕🌕🌑🌑 | 13/04 |
 | [The Passion of the Christ](https://www.imdb.com/title/tt0335345/) | 🌕🌕🌕🌗🌑 | 04/03 |
