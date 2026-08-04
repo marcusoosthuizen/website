@@ -14,5 +14,5 @@ Currently Reading:
 
 | Book                     | Score | Date  |
 |---------------------------|-------|-------|
-| [Mythology](https://www.goodreads.com/book/show/33784345-mythology)              | 🌕🌕🌕🌗🌑 | 02/07 |
+| [Mythology](https://www.goodreads.com/book/show/33784345-mythology)              | 🌕🌕🌕🌗🌑 | 02/08 |
 | [The Persians](https://www.goodreads.com/book/show/2233707.The_Persians)              | 🌕🌕🌕🌑🌑 | 06/05 |
