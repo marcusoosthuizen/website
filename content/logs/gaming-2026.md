@@ -10,8 +10,6 @@ params:
 
 I've played more than these, but it would be a lot of work to list them all, so I'm starting the list from this year. Any games I complete (normally or 100%) will show up here.
 
-Currently Playing: [Persona 5 Royal](https://www.igdb.com/games/persona-5-royal)
-
 
 
 | Game                          | System   | Score | Date  |

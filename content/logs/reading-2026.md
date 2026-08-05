@@ -10,8 +10,6 @@ params:
 
 I'm trying to read more so if you have any book recommendations, let me know!
 
-Currently Reading:
-
 | Book                     | Score | Date  |
 |---------------------------|-------|-------|
 | [Mythology](https://www.goodreads.com/book/show/33784345-mythology)              | 🌕🌕🌕🌗🌑 | 02/08 |
