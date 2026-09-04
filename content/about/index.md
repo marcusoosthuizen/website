@@ -7,7 +7,7 @@ title: About Me
 # About Me
 Hello! I am Marcus Oosthuizen (as you have probably guessed), and I am currently in my third year of study at university, completing my bachelor's degree in computer science. 
 
-In my spare time I enjoy reading, programming and messing around with linux. I'm also a big fan of [Vinland Saga](https://www.imdb.com/title/tt10233448) & [The Binding of Issac](https://www.igdb.com/games/the-binding-of-isaac-repentance). 
+In my spare time I enjoy reading, programming and messing around with linux.
 
 This website was built to share anything interesting I'm doing or working on.
 
