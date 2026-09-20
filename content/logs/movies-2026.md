@@ -5,13 +5,14 @@ categories:
 tags:
   - movies
 params:
-  entries: 6
+  entries: 7
 ---
 
 I don't watch movies very often so this probably won't have much :(
 
 | Movie                     | Score | Date  |
 |---------------------------|-------|-------|
+| [Resident Evil](https://www.imdb.com/title/tt35538033) | 🌕🌕🌕🌑🌑 | 20/09 |
 | [Obsession](https://www.imdb.com/title/tt37287335/) | 🌕🌗🌑🌑🌑 | 04/09 |
 | [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616) | 🌕🌕🌕🌑🌑 | 02/08 |
 | [Backrooms](https://www.imdb.com/title/tt26657236/) | 🌕🌕🌕🌕🌑 | 09/06 |
