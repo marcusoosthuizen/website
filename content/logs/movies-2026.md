@@ -5,13 +5,15 @@ categories:
 tags:
   - movies
 params:
-  entries: 7
+  entries: 8
 ---
 
 I don't watch movies very often so this probably won't have much :(
 
 | Movie                     | Score | Date  |
 |---------------------------|-------|-------|
+
+| [Boss Level](https://www.imdb.com/title/tt7638348) | 🌕🌕🌕🌕🌗 | 09/10 |
 | [Resident Evil](https://www.imdb.com/title/tt35538033) | 🌕🌕🌕🌑🌑 | 20/09 |
 | [Obsession](https://www.imdb.com/title/tt37287335/) | 🌕🌗🌑🌑🌑 | 04/09 |
 | [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616) | 🌕🌕🌕🌑🌑 | 02/08 |
