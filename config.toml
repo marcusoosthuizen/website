@@ -93,3 +93,6 @@ weight = 5
   [[params.social]]
     name = "github"
     link = "https://github.com/marcusoosthuizen"
+  [[params.social]]
+    name = "linkedin"
+    link = "https://www.linkedin.com/in/marcus-oosthuizen/"

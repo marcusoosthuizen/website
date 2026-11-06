@@ -11,9 +11,9 @@
       "desc":"An upcoming game with an old-school raycaster look."
     },
     {
-      "name":"LFS Build",
-      "url":"/projects/lfs",
-      "desc":"My attempt at building a working lfs system."
+      "name":"Custom Fedora Image",
+      "url":"/projects/os",
+      "desc":"My own immutable system!"
     }
 
   ]
