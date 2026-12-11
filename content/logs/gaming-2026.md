@@ -5,7 +5,7 @@ categories:
 tags:
   - gaming
 params:
-  entries: 6
+  entries: 7
 ---
 
 I've played more than these, but it would be a lot of work to list them all, so I'm starting the list from this year. Any games I complete (normally or 100%) will show up here.
@@ -14,6 +14,7 @@ I've played more than these, but it would be a lot of work to list them all, so 
 
 | Game                          | System   | Score | Date  |
 |-------------------------------|----------|-------|-------|
+| [Forager](https://www.igdb.com/games/forager) (Replayed)           | Switch    | 🌕🌕🌕🌗🌑 | 11/12 |
 | [Terraria: Calamity Mod](https://www.igdb.com/games/terraria-calamity-mod)       | Steam  | 🌕🌕🌕🌑🌑 | 17/06 |
 | [Fire Emblem: Three Houses](https://www.igdb.com/games/fire-emblem-three-houses)       | Switch  | 🌕🌕🌕🌕🌗 | 26/04 |
 | [Kirby Air Riders](https://www.igdb.com/games/kirby-air-riders) (100%)       | Switch 2 | 🌕🌕🌕🌕🌑 | 04/04 |
